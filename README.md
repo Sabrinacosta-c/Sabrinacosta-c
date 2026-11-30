@@ -36,6 +36,20 @@ I work independently throughout the mobile development lifecycle, from implement
 - VS Code
 - Postman
 
+### 💼 Professional Experience
+
+Independently developed and delivered three mobile applications using React Native and Expo, managing the complete development lifecycle from implementation to production release.
+
+- Developed mobile applications using JavaScript and TypeScript.
+- Integrated REST APIs and managed application data.
+- Implemented state management using Redux Toolkit and Context API.
+- Used TanStack Query for server-state management and data fetching.
+- Managed debugging, testing and troubleshooting.
+- Configured application builds and releases using Expo EAS.
+- Managed application deployment and publishing workflows.
+
+**Projects:** Badge8108 · Memories · Yooagen
+
 ### 📱 What I Do
 
 - Develop cross-platform mobile applications.
